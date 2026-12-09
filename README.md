@@ -1,4 +1,6 @@
 # React Flow Showcase
+<img width="944" height="391" alt="image" src="https://github.com/user-attachments/assets/6785e9cd-0226-4431-bd8b-2c9bab99b8fd" />
+
 Interactive architecture diagram of a shopping app (web, iOS and Android clients, backends, services, databases and events), built with React 19, TypeScript, Vite, [React Flow v11](https://reactflow.dev/) and Dagre. It uses demo data and isn't connected to live services.
 ## Quick start
 Requires Node.js 20+.
